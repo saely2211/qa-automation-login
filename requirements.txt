@@ -1,5 +1,1 @@
-<<<<<<< HEAD
 pytest
-=======
-pytest 
->>>>>>> 1d34136 (feat: crea estructura inicial del proyecto qa)
