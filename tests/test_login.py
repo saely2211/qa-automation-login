@@ -4,4 +4,4 @@ def test_login():
 
     assert username == "admin"
 
-    assert password == "1234"
+    assert password == "12345"
