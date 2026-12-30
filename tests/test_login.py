@@ -1,5 +1,5 @@
 def test_login():
-    usuario = "admin"
+    usuario = "admininistrator"
     password = "12345"
 
     assert username == "admin"
